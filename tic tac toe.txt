@@ -1,0 +1,25 @@
+function startTic(){
+  document.body.style.background = "linear-gradient(45deg,#ff9a9e,#fad0c4)";
+  let board = Array(9).fill('');
+  let turn = 'X';
+
+  const c = document.getElementById('gameContainer');
+  c.innerHTML = '<div class="grid">'+board.map((_,i)=><div class="cell" onclick="move(${i})"></div>).join('')+'</div>';
+
+  window.move = (i)=>{
+    if(board[i]) return vibrate();
+    board[i]=turn; document.getElementsByClassName('cell')[i].innerText=turn;
+    if(checkWin()){
+      alert(turn+" Wins 🎉");
+      updateScore(10);
+    } 
+    turn = turn==='X'?'O':'X'; 
+  }
+
+  function checkWin(){
+    const w=[[0,1,2],[3,4,5],[6,7,8]];
+    return w.some(([a,b,c])=>board[a]&&board[a]===board[b]&&board[b]===board[c]);
+  }
+
+  currentGame={restart:startTic}; 
+}

@@ -1,0 +1,8 @@
+function startSudoku(){
+  document.body.style.background="linear-gradient(45deg,#11998e,#38ef7d)";
+  document.getElementById('gameContainer').innerHTML="<h2>Sudoku Coming Soon</h2>";
+  currentGame={restart:startSudoku}; 
+}
+
+
+

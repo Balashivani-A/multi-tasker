@@ -1,0 +1,15 @@
+function startLudo(){
+  document.body.style.background="linear-gradient(45deg,#f953c6,#b91d73)";
+  document.getElementById('gameContainer').innerHTML="<h2>🎲 Ludo (Basic)</h2><button onclick='roll()'>Roll Dice</button><p id='dice'></p>";
+
+  window.roll=()=>{
+    let d=Math.ceil(Math.random()*6);
+    document.getElementById('dice').innerText="Dice: "+d;
+    updateScore(d);
+  }
+
+  currentGame={restart:startLudo}; 
+}
+
+
+

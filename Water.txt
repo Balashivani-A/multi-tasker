@@ -1,0 +1,5 @@
+function startWater(){
+  document.body.style.background="linear-gradient(45deg,#00c6ff,#0072ff)";
+  document.getElementById('gameContainer').innerHTML="<h2>💧 Water Sort (Demo)</h2>";
+  currentGame={restart:startWater}; 
+}

@@ -1,0 +1,16 @@
+function startQuiz(){
+  document.body.style.background = "linear-gradient(45deg,#667eea,#764ba2)";
+  const q=[{q:"Capital of India?",a:"delhi"}];
+  const c=document.getElementById('gameContainer');
+
+  c.innerHTML=<h2>${q[0].q}</h2><input id='a'><button onclick='chk()'>Submit</button>;
+
+  window.chk=()=>{
+    if(document.getElementById('a').value.toLowerCase()==q[0].a){
+    updateScore(5);
+    alert('Correct');
+  } else { motivate(); }
+ }
+
+ currentGame={restart:startQuiz}; 
+}

@@ -1,0 +1,18 @@
+function startHill(){
+  document.body.style.background="linear-gradient(45deg,#ff9966,#ff5e62)";
+  const canvas=document.createElement('canvas');
+  canvas.width=300; canvas.height=200;
+  const ctx=canvas.getContext('2d');
+  document.getElementById('gameContainer').innerHTML='';
+  document.getElementById('gameContainer').appendChild(canvas);
+
+  let x=0;
+  let loop=setInterval(()=>{ 
+    ctx.clearRect(0,0,300,200);
+    ctx.fillRect(x,150,30,20);
+    x+=2;
+    updateScore(1);
+  },50);
+
+  currentGame={pause:()=>clearInterval(loop),restart:startHill}; 
+}

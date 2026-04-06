@@ -1,0 +1,20 @@
+function startPlane(){
+  document.body.style.background="black";
+  const canvas=document.createElement('canvas');
+  canvas.width=300; canvas.height=400;
+  const ctx=canvas.getContext('2d');
+  document.getElementById('gameContainer').innerHTML='';
+  document.getElementById('gameContainer').appendChild(canvas);
+
+  let x=150;
+
+  document.onmousemove=e=>x=e.offsetX;
+
+  let loop=setInterval(()=>{
+    ctx.clearRect(0,0,300,400);
+    ctx.fillStyle='white';
+    ctx.fillRect(x,350,20,20);
+  },50);
+
+  currentGame={pause:()=>clearInterval(loop),restart:startPlane}; 
+}

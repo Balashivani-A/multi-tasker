@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Multi Tasker 🎮</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<h1>🎮 Multi Tasker</h1>
+<div class="menu">
+  <button onclick="loadGame('tic')">❌ Tic Tac Toe</button>
+  <button onclick="loadGame('snake')">🐍 Snake</button>
+  <button onclick="loadGame('quiz')">🧠 Quiz</button>
+  <button onclick="loadGame('water')">💧 Water Sort</button>
+  <button onclick="loadGame('ludo')">🎲 Ludo</button>
+  <button onclick="loadGame('sudoku')">🔢 Sudoku</button>
+  <button onclick="loadGame('plane')">✈️ Fighter</button>
+  <button onclick="loadGame('hill')">🚗 Hill Climb</button>
+</div>
+<div id="score">Score: 0</div>
+<div id="gameContainer">
+</div><div class="controls">
+  <button onclick="pauseGame()">⏸</button>
+  <button onclick="resumeGame()">▶</button>
+  <button onclick="restartGame()">🔄</button>
+</div>
+<script src="main.js"></script>
+<script src="games/tic.js"></script>
+<script src="games/snake.js"></script>
+<script src="games/quiz.js"></script>
+<script src="games/water.js"></script>
+<script src="games/ludo.js"></script>
+<script src="games/sudoku.js"></script>
+<script src="games/plane.js"></script>
+<script src="games/hill.js"></script>
+</body>
+</html>
